@@ -1,6 +1,6 @@
 name: brazil_state_flags
 description: Bandeiras dos 26 estados brasileiros e do Distrito Federal. Flags of the Brazilian states, as vectors in pure Dart. No assets, no dependencies, sharp at any size.
-version: 1.0.2
+version: 1.0.3
 homepage: https://github.com/Adrianogba/brazil_state_flags_flutter
 repository: https://github.com/Adrianogba/brazil_state_flags_flutter
 issue_tracker: https://github.com/Adrianogba/brazil_state_flags_flutter/issues
@@ -44,5 +44,5 @@ dev_dependencies:
     sdk: flutter
   # Build-time only: used by tool/generate_flags.dart to convert the source
   # SVGs into lib/src/data/. Not shipped to consumers.
-  xml: ^6.5.0
+  xml: ^7.2.0
   path: ^1.9.0

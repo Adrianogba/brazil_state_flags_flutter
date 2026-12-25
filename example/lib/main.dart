@@ -1,6 +1,6 @@
 import 'package:brazil_state_flags/brazil_state_flags.dart';
 import 'package:brazil_state_flags/lookup.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(const ExampleApp());
 

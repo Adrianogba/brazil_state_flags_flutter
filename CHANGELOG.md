@@ -6,6 +6,16 @@ e [Semantic Versioning](https://semver.org/lang/pt-BR/).
 This project follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and [Semantic Versioning](https://semver.org/).
 
+## 1.0.3
+
+**Português**
+
+- Atualização de manutenção para acompanhar as versões mais recentes do Flutter.
+
+**English**
+
+- Maintenance update to keep up with the latest Flutter versions.
+
 ## 1.0.2
 
 ### Corrigido / Fixed
